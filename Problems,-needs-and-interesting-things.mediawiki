@@ -34,8 +34,8 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *[https://github.com/cranec-project/Covid-19/issues/18 Need]: once an infected individual is identified, identify who that individual contacted in hospital. An image analysis system or an RFID system (all comers wear transponders) would be nice
 *[https://github.com/cranec-project/Covid-19/issues/19 Problem]: Testing time for suspected patients (4 hours+) is longer than treatment time. Treatment time should be as short as possible to prevent time overlap with infected patients. This means a patient cannot be tested before treatment in ER (for non-covid-19) starts
 *[https://github.com/cranec-project/Covid-19/issues/20 Problem]: Covid-19 infected are identified by triage using clinical symptoms. however, many infected do not have significant symptoms. In any case, this decides how patient will be treated; this is mainly for personnel safety as most infected patients are not at significant risk.
-*Problem: Dual-issue patients, which are either actually ill or in quarantine, but have a medical need, for example, broken limb, heart-failure, etc. and therefore need non-covid treatment.
-*Insight: People do not come. Later they will not be able to
+*[https://github.com/cranec-project/Covid-19/issues/21 Problem]: Dual-issue patients, which are either actually ill or in quarantine, but have a medical need, for example, broken limb, heart-failure, etc. and therefore need non-covid treatment.
+*[https://github.com/cranec-project/Covid-19/issues/22 Insight]: People do not come. Later they will not be able to
 
 '''Resuscitation''':
 *Infected and suspect patients are in isolation. Resuscitation team is not wearing suits. If an event happens, by the time team puts on suit (5 minutes plus), patient is brain dead. Probably need at least 2 people in a team. A resuscitation can take up to 40 minutes
