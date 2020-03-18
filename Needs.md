@@ -13,12 +13,4 @@ the more detailed the need the better.
 please note some needs are "mere" requests for information and some needs describe problems but do not identify specific needs and some are quite specifically defined needs.
 
 **more about needs**
-From discussions with medical teams working at major hospitals, we put together the following list of needs, as they relate to the work done in the hospital. The idea being that what we can learn now can be used to help develop tools and practices which will help late. In a very simplistic manner, the time line is divided into two:
-Stage 1. pre-crisis mode: the number of patients is large but can be handled using existing medical teams & equipment
-Stage 2. crisis mode: the number of patients overwhelms the available skilled medical teams and availability of equipment.
-Some causes of problems already at stage 1 are due to mix of infected and non-infected people coming to hospital, existence of suspected patients who have an additional medical need, the application of restrictive medicine which separates the medical team form the patients and team safety needs. 
-Some causes of problems at stage 2 include lack of trained medical personal and lack of certain equipment. There is an acute need for training systems to quickly bring personnel (medical and other) up to speed to provide palliative care and also treatment via standard protocols to expected ill.
-Two very general solution directions are finding ways to allow more remote operation by personnel and reducing the complexity of providing treatment.
-In the below there are mainly two types of needs:
-	1. needs of the patient
-	2. needs of the team 
+From discussions with medical teams working at major hospitals, we put together the following list of needs, as they relate to the work done in the hospital. [read more...](https://github.com/cranec-project/Covid-19/wiki/Problems,-needs-and-interesting-things)
