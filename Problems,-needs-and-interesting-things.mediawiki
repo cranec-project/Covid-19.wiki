@@ -1,4 +1,5 @@
-I have not yet linked the below to specific issues, would be happy for help in doing so. also, the needs identified below are in process of being entered as issues.
+I have not yet linked the below to specific issues, would be happy for help in doing so. also, the needs identified below are in the process of being entered as issues.
+due to temporary problems with GitHub, a link to issues in plain text is found [[tempissues|here]].
 
 '''Problems, needs and interesting things'''. Not in order of importance.
 
