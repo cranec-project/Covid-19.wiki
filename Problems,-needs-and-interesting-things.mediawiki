@@ -24,7 +24,7 @@ The below points will be placed into separate files and more details added.
 '''Patient population''':
 
 Patients are divided into mild, severe and critical. Many of the severe and critical patients appear to be difficult because they need regular medical care, rather than covid-specific medical care. Also, once a patient becomes critical, care is very complex independently of covid-infection.
-*Information need: percentage of care that sever and critical patients need that is due to co-morbidities, rather than to covid-19. This will affect training, for example.
+*Information [https://github.com/cranec-project/Covid-19/issues/13 need]: percentage of care that severe and critical patients need that is due to co-morbidities, rather than to covid-19. This will affect training, for example.
 *Information need: what does disease prognosis look like, especially what downward spiral looks like, potentially we can triage (using a predictive AI system) and send "slow decline" to other treatment. Old people seem to decline fast – 24-72 hours. Also, identifying stages may help inflection points where it pays to apply more resources
 *Information need: data showing viral load as a function of time and if possible, clinical picture, again, can be used for prediction and triage
 *Information need: any differences between covid-pneumonia and other pneumonia, especially re treatment and stop-gap measures. Can help fine tune equipment design
