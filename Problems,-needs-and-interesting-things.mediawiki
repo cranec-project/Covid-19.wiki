@@ -16,8 +16,8 @@ Two very general solution directions are finding ways to allow more remote opera
 
 In the below there are mainly two types of needs:
 
-#. needs of the patient
-#. needs of the team 
+# needs of the patient
+# needs of the team 
 
 The below points will be placed into separate files and more details added.
 ----
@@ -77,7 +77,9 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *Problem: Prevent aerosol (which is very infectious) when insert/remove/suction
 *Problem: ventilated patients need more care: suction, adjustment of ventilator, blood tests (3+ times a day, perhaps 1cc each time)
 *Specific problem: tracking blood gasses in ventilated patients. Even if you can take blood, testing the blood is a huge task.
-*Need: the number of good ventilators is small (possibly less than 10% of worst case peak need), but it should be possible to design and build "good-enough" ventilators in mass amounts which have following characteristics: 1. Save significantly more patients than they are expected to injure. 2. Easily operated by non-skilled persons.
+*Need: the number of good ventilators is small (possibly less than 10% of worst case peak need), but it should be possible to design and build "good-enough" ventilators in mass amounts which have following characteristics: 
+**# Save significantly more patients than they are expected to injure. 
+**# Easily operated by non-skilled persons.
 *Need: Expect many patients to need two weeks on ventilation (some long after pandemic is stopped). What is needed is a mathematical model to allow the prediction of ventilation needs
 *Need: expect thousands of ventilated patients within a few weeks. Need a better definition of this need
 '''Other equipment needs''':
