@@ -27,27 +27,27 @@ The below points will be placed into separate files and more details added.
 
 Patients are divided into mild, severe and critical. Many of the severe and critical patients appear to be difficult because they need regular medical care, rather than covid-specific medical care. Also, once a patient becomes critical, care is very complex independently of covid-infection.
 
-Information need: percentage of care that sever and critical patients need that is due to co-morbidities, rather than to covid-19. This will affect training, for example.
+    Information need: percentage of care that sever and critical patients need that is due to co-morbidities, rather than to covid-19. This will affect training, for example.
 
-Information need: what does disease prognosis look like, especially what downward spiral looks like, potentially we can triage (using a predictive AI system) and send "slow decline" to other treatment. Old people seem to decline fast – 24-72 hours. Also, identifying stages may help inflection points where it pays to apply more resources
+    Information need: what does disease prognosis look like, especially what downward spiral looks like, potentially we can triage (using a predictive AI system) and send "slow decline" to other treatment. Old people seem to decline fast – 24-72 hours. Also, identifying stages may help inflection points where it pays to apply more resources
 
-Information need: data showing viral load as a function of time and if possible, clinical picture, again, can be used for prediction and triage
+    Information need: data showing viral load as a function of time and if possible, clinical picture, again, can be used for prediction and triage
 
-Information need: any differences between covid-pneumonia and other pneumonia, especially re treatment and stop-gap measures. Can help fine tune equipment design
+    Information need: any differences between covid-pneumonia and other pneumonia, especially re treatment and stop-gap measures. Can help fine tune equipment design
 
 '''ER''':
 
-Need: Preventing ER acting as focus of infection, starting from when people arrive at ER. Due to fear of covid-infection, number of people coming to ER is down by 50%+, but expected to pop right back
+    Need: Preventing ER acting as focus of infection, starting from when people arrive at ER. Due to fear of covid-infection, number of people coming to ER is down by 50%+, but expected to pop right back
 
-Need: once an infected individual is identified, identify who that individual contacted in hospital. An image analysis system or an RFID system (all comers wear transponders) would be nice
+    Need: once an infected individual is identified, identify who that individual contacted in hospital. An image analysis system or an RFID system (all comers wear transponders) would be nice
 
-Problem: Testing time for suspected patients (4 hours+) is longer than treatment time. Treatment time should be as short as possible to prevent time overlap with infected patients. This means a patient cannot be tested before treatment in ER (for non-covid-19) starts
+    Problem: Testing time for suspected patients (4 hours+) is longer than treatment time. Treatment time should be as short as possible to prevent time overlap with infected patients. This means a patient cannot be tested before treatment in ER (for non-covid-19) starts
 
-Problem: Covid-19 infected are identified by triage using clinical symptoms. however, many infected do not have significant symptoms. In an case, this decides how patient will be treated; this is mainly for personnel safety as most infected patients are not at significant risk.
+    Problem: Covid-19 infected are identified by triage using clinical symptoms. however, many infected do not have significant symptoms. In an case, this decides how patient will be treated; this is mainly for personnel safety as most infected patients are not at significant risk.
 
-Problem: Dual-issue patients, which are either actually ill or in quarantine, but have a medical need, for example, broken limb, heart-failure, etc. and therefore need non-covid treatment.
+    Problem: Dual-issue patients, which are either actually ill or in quarantine, but have a medical need, for example, broken limb, heart-failure, etc. and therefore need non-covid treatment.
 
-People do not come. Later they will not be able to
+    Insight: People do not come. Later they will not be able to
 
 '''Resuscitation''':
 
@@ -71,7 +71,7 @@ People do not come. Later they will not be able to
 
     Need: patient intake current involves, clinical diagnosis, testing, unlocking isolation ward and patient ingress, suited-nurse taking medical data nd then putting in a room. This may not be scalable.
 
-Problem. Many patients under isolation are not bed-ridden and get antsy, and may not cooperate. This is especially important when a team member enters the isolation ward and should not come in contact with these patients. Patients are between 1-4 in a room in wards. In tents it could be many more.
+    Problem. Many patients under isolation are not bed-ridden and get antsy, and may not cooperate. This is especially important when a team member enters the isolation ward and should not come in contact with these patients. Patients are between 1-4 in a room in wards. In tents it could be many more.
 
     Problem. A significant percentage of patients need assistance in daily living activities
 
@@ -87,7 +87,7 @@ Problem. Many patients under isolation are not bed-ridden and get antsy, and may
 
     Need: easy way to train personnel used to on-patient treatment, to perform restrictive medicine. This includes both day-to-day care and responding to alert situations, also those short of actual resuscitation. Will include in part web pages, self-paced training, videos.
 
-General need: data interoperation especially of wide range of systems. As crisis deepens, the range of equipment models being used will increase. In some cases, need a way to read and automatically enter data shown on equipment into emr. Different hospitals may use different data systems.
+    General need: data interoperation especially of wide range of systems. As crisis deepens, the range of equipment models being used will increase. In some cases, need a way to read and automatically enter data shown on equipment into emr. Different hospitals may use different data systems.
 
     Remote data sensing: especially audio (of lungs), but also standard measurements. It should be assumed that existing "smart" equipment will run out, so ways of repurposing other equipment, such as fitbit, is useful. Some systems do not work well once ventilation is initiated and one cannot expect all ventilators to provided even respiratory sensing. Some systems require patient cooperation.
 
@@ -97,17 +97,17 @@ General need: data interoperation especially of wide range of systems. As crisis
 
 '''Data processing''':
 
-General problem: Large amounts of data are being generated, however, some data is not saved, some does not make it easily into MER systems and much is not acted on to change treatment methods. 
+    General problem: Large amounts of data are being generated, however, some data is not saved, some does not make it easily into MER systems and much is not acted on to change treatment methods. 
 
-Need: actual needs and problems depends on the shape of the unfolding of the crisis. What is needed is an online model which shows the various needs for treatment, beds, equipment, various stages of patients, medical personnel availability as a function of crisis development, so that better assessment of material needs can be made.
+    Need: actual needs and problems depends on the shape of the unfolding of the crisis. What is needed is an online model which shows the various needs for treatment, beds, equipment, various stages of patients, medical personnel availability as a function of crisis development, so that better assessment of material needs can be made.
 
 '''Testing''':
 
     Problem: test cycle time is very long, partly due to agglomeration of tests, partly due to sample preparation and partly due to the number of PCT cycles need. What is needed is a test solution where the entire time from start to finish is short, say 30 minutes.
 
-Need: early testing, especially of medical team.
+    Need: early testing, especially of medical team.
 
-Problem: processing samples is a risk – exposing swab makes aerosol, as do blood test processing. What is needed is a fixing solution which immediately when test is taken from patient prevents the bio-material from being infectious
+    Problem: processing samples is a risk – exposing swab makes aerosol, as do blood test processing. What is needed is a fixing solution which immediately when test is taken from patient prevents the bio-material from being infectious
 
     Information need: baseline values for various conditions (such as viral load) not clear yet.
 
