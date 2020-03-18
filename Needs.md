@@ -1,4 +1,3 @@
-due to problems with github, if you want to see the issues, click [here](https://github.com/cranec-project/Covid-19/wiki/issues-in-plain-text).
 
 
 Needs are at the heart of this project. Our goal is to make sure engineers and other problem solvers understand the needs of the medical staff as well as they can, so they can provide better and more timely solutions. 
