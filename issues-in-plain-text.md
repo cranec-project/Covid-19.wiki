@@ -1,5 +1,6 @@
 sorry, some problems with github, i copy the issues here:
-the following links may work
+the following links may work:
+
 [issue 1: Mechanical ventilation needs](https://github.com/cranec-project/Covid-19/issues/1)
 
 [issue 2: Mutation tracking](https://github.com/cranec-project/Covid-19/issues/2)
