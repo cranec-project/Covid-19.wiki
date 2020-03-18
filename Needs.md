@@ -3,7 +3,7 @@ please note that needs for the short term are probably characterized by fitting 
 
 **how it works** 
 
-Needs are organized as issues in the github framework. Each issue has labels that identify its state and also type. this helps you search. Click [here](https://github.com/cranec-project/Covid-19/issues)to go to issues.
+Needs are organized as issues in the github framework. Each issue has labels that identify its state and also type. this helps you search. Click [here](https://github.com/cranec-project/Covid-19/issues) to go to issues.
 
 click [here](https://github.com/cranec-project/Covid-19/labels/Need) to go to needs entry and review.
 
