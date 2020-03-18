@@ -1,29 +1,32 @@
 sorry, some problems with github, i copy the issues here:
 the following links may work:
 
-[issue 1: Mechanical ventilation needs](https://github.com/cranec-project/Covid-19/issues/1)
-
-[issue 2: Mutation tracking](https://github.com/cranec-project/Covid-19/issues/2)
-
-[issue 3: Home care](https://github.com/cranec-project/Covid-19/issues/3)
-
-[issue 4: Patient group deterioration simulation](https://github.com/cranec-project/Covid-19/issues/4)
-
-[issue 5: Q. about testing kits](https://github.com/cranec-project/Covid-19/issues/5)
-
-[issue 6: triage at emergency room](https://github.com/cranec-project/Covid-19/issues/6)
-
-[issue 7: Mass-usage ventilation system](https://github.com/cranec-project/Covid-19/issues/7)
-
-[issue 8: Robotic delivery](https://github.com/cranec-project/Covid-19/issues/8)
-
-[issue 9: Personal isolator for nebulizer, and Bipap](https://github.com/cranec-project/Covid-19/issues/9)
-
-[issue 10: Easy-ingress safety suit](https://github.com/cranec-project/Covid-19/issues/10)
+[issue 12: Consumables](https://github.com/cranec-project/Covid-19/issues/12)
 
 [issue 11: Training for rapid on-boarding](https://github.com/cranec-project/Covid-19/issues/11)
 
-[issue 12: Consumables](https://github.com/cranec-project/Covid-19/issues/12)
+[issue 10: Easy-ingress safety suit](https://github.com/cranec-project/Covid-19/issues/10)
+
+[issue 9: Personal isolator for nebulizer, and Bipap](https://github.com/cranec-project/Covid-19/issues/9)
+
+[issue 8: Robotic delivery](https://github.com/cranec-project/Covid-19/issues/8)
+
+[issue 7: Mass-usage ventilation system](https://github.com/cranec-project/Covid-19/issues/7)
+
+[issue 6: triage at emergency room](https://github.com/cranec-project/Covid-19/issues/6)
+
+[issue 5: Q. about testing kits](https://github.com/cranec-project/Covid-19/issues/5)
+
+[issue 4: Patient group deterioration simulation](https://github.com/cranec-project/Covid-19/issues/4)
+
+[issue 3: Home care](https://github.com/cranec-project/Covid-19/issues/3)
+
+[issue 2: Mutation tracking](https://github.com/cranec-project/Covid-19/issues/2)
+
+[issue 1: Mechanical ventilation needs](https://github.com/cranec-project/Covid-19/issues/1)
+
+
+
 
     "title": "Consumables",
     "body": "Many corona patients have comorbidities, including infectious diseases. There is a need to track and predict usage of consumables so that they can be manufactures and distributed in time.",
