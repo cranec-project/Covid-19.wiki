@@ -1,4 +1,4 @@
-_I have not yet linked the below to specific issues, would be happy for help in doing so. also, the needs identified below are in process of being entered as issues_.
+I have not yet linked the below to specific issues, would be happy for help in doing so. also, the needs identified below are in process of being entered as issues.
 
 '''Problems, needs and interesting things'''. Not in order of importance.
 
@@ -8,7 +8,7 @@ Stage 1. pre-crisis mode: the number of patients is large but can be handled usi
 
 Stage 2. crisis mode: the number of patients overwhelms the available skilled medical teams and availability of equipment.
 
-Some causes of problems already at stage 1 are due to mix of infected and non-infected people coming to hospital, existence of suspected patients who have an additional medical need, the application of restrictive medicine which separates the medical team form the patients and team safety needs. 
+Some causes of problems already at stage 1 are due to mix of infected and non-infected people coming to hospital, existence of suspected patients who have an additional medical need, the application of restrictive medicine which separates the medical team from the patients and team safety needs. 
 
 Some causes of problems at stage 2 include lack of trained medical personal and lack of certain equipment. There is an acute need for training systems to quickly bring personnel (medical and other) up to speed to provide palliative care and also treatment via standard protocols to expected ill.
 
