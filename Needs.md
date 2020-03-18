@@ -1,3 +1,6 @@
+due to problems with github, if you want to see the issues, click [here](https://github.com/cranec-project/Covid-19/wiki/issues-in-plain-text).
+
+
 Needs are at the heart of this project. Our goal is to make sure engineers and other problem solvers understand the needs of the medical staff as well as they can, so they can provide better and more timely solutions. 
 please note that needs for the short term are probably characterized by fitting into existing frameworks. needs for the longer term (at overwhelm stage) probably can be less standard, but still need to fit into processes and skills and traditions of healthcare.
 
