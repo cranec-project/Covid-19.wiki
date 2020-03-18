@@ -25,15 +25,15 @@ The below points will be placed into separate files and more details added.
 
 Patients are divided into mild, severe and critical. Many of the severe and critical patients appear to be difficult because they need regular medical care, rather than covid-specific medical care. Also, once a patient becomes critical, care is very complex independently of covid-infection.
 *Information [https://github.com/cranec-project/Covid-19/issues/13 need]: percentage of care that severe and critical patients need that is due to co-morbidities, rather than to covid-19. This will affect training, for example.
-*Information need: what does disease prognosis look like, especially what downward spiral looks like, potentially we can triage (using a predictive AI system) and send "slow decline" to other treatment. Old people seem to decline fast – 24-72 hours. Also, identifying stages may help inflection points where it pays to apply more resources
-*Information need: data showing viral load as a function of time and if possible, clinical picture, again, can be used for prediction and triage
-*Information need: any differences between covid-pneumonia and other pneumonia, especially re treatment and stop-gap measures. Can help fine tune equipment design
+*Information [https://github.com/cranec-project/Covid-19/issues/14 need]: what does disease prognosis look like, especially what downward spiral looks like, potentially we can triage (using a predictive AI system) and send "slow decline" to other treatment. Old people seem to decline fast – 24-72 hours. Also, identifying stages may help inflection points where it pays to apply more resources
+*Information [https://github.com/cranec-project/Covid-19/issues/15 need]: data showing viral load as a function of time and if possible, clinical picture, again, can be used for prediction and triage
+*Information [https://github.com/cranec-project/Covid-19/issues/16 need]: any differences between covid-pneumonia and other pneumonia, especially re treatment and stop-gap measures. Can help fine tune equipment design
 
 '''ER''':
-*Need: Preventing ER acting as focus of infection, starting from when people arrive at ER. Due to fear of covid-infection, number of people coming to ER is down by 50%+, but expected to pop right back
-*Need: once an infected individual is identified, identify who that individual contacted in hospital. An image analysis system or an RFID system (all comers wear transponders) would be nice
-*Problem: Testing time for suspected patients (4 hours+) is longer than treatment time. Treatment time should be as short as possible to prevent time overlap with infected patients. This means a patient cannot be tested before treatment in ER (for non-covid-19) starts
-*Problem: Covid-19 infected are identified by triage using clinical symptoms. however, many infected do not have significant symptoms. In an case, this decides how patient will be treated; this is mainly for personnel safety as most infected patients are not at significant risk.
+*[https://github.com/cranec-project/Covid-19/issues/17 Need]: Preventing ER acting as focus of infection, starting from when people arrive at ER. Due to fear of covid-infection, number of people coming to ER is down by 50%+, but expected to pop right back
+*[https://github.com/cranec-project/Covid-19/issues/18 Need]: once an infected individual is identified, identify who that individual contacted in hospital. An image analysis system or an RFID system (all comers wear transponders) would be nice
+*[https://github.com/cranec-project/Covid-19/issues/19 Problem]: Testing time for suspected patients (4 hours+) is longer than treatment time. Treatment time should be as short as possible to prevent time overlap with infected patients. This means a patient cannot be tested before treatment in ER (for non-covid-19) starts
+*[https://github.com/cranec-project/Covid-19/issues/20 Problem]: Covid-19 infected are identified by triage using clinical symptoms. however, many infected do not have significant symptoms. In any case, this decides how patient will be treated; this is mainly for personnel safety as most infected patients are not at significant risk.
 *Problem: Dual-issue patients, which are either actually ill or in quarantine, but have a medical need, for example, broken limb, heart-failure, etc. and therefore need non-covid treatment.
 *Insight: People do not come. Later they will not be able to
 
