@@ -1,0 +1,152 @@
+_I have not yet linked the below to specific issues, would be happy for help in doing so. also, the needs identified below are in process of being entered as issues_.
+
+'''Problems, needs and interesting things'''. Not in order of importance.
+
+From discussions with medical teams working at major hospitals, we put together the following list of needs, as they relate to the work done in the hospital. The idea being that what we can learn now can be used to help develop tools and practices which will help late. In a very simplistic manner, the time line is divided into two:
+
+Stage 1. pre-crisis mode: the number of patients is large but can be handled using existing medical teams & equipment
+
+Stage 2. crisis mode: the number of patients overwhelms the available skilled medical teams and availability of equipment.
+
+Some causes of problems already at stage 1 are due to mix of infected and non-infected people coming to hospital, existence of suspected patients who have an additional medical need, the application of restrictive medicine which separates the medical team form the patients and team safety needs. 
+
+Some causes of problems at stage 2 include lack of trained medical personal and lack of certain equipment. There is an acute need for training systems to quickly bring personnel (medical and other) up to speed to provide palliative care and also treatment via standard protocols to expected ill.
+
+Two very general solution directions are finding ways to allow more remote operation by personnel and reducing the complexity of providing treatment.
+
+In the below there are mainly two types of needs:
+
+    1. needs of the patient
+
+    2. needs of the team 
+
+The below points will be placed into separate files and more details added.
+
+'''Patient population''':
+
+Patients are divided into mild, severe and critical. Many of the severe and critical patients appear to be difficult because they need regular medical care, rather than covid-specific medical care. Also, once a patient becomes critical, care is very complex independently of covid-infection.
+
+Information need: percentage of care that sever and critical patients need that is due to co-morbidities, rather than to covid-19. This will affect training, for example.
+
+Information need: what does disease prognosis look like, especially what downward spiral looks like, potentially we can triage (using a predictive AI system) and send "slow decline" to other treatment. Old people seem to decline fast – 24-72 hours. Also, identifying stages may help inflection points where it pays to apply more resources
+
+Information need: data showing viral load as a function of time and if possible, clinical picture, again, can be used for prediction and triage
+
+Information need: any differences between covid-pneumonia and other pneumonia, especially re treatment and stop-gap measures. Can help fine tune equipment design
+
+'''ER''':
+
+Need: Preventing ER acting as focus of infection, starting from when people arrive at ER. Due to fear of covid-infection, number of people coming to ER is down by 50%+, but expected to pop right back
+
+Need: once an infected individual is identified, identify who that individual contacted in hospital. An image analysis system or an RFID system (all comers wear transponders) would be nice
+
+Problem: Testing time for suspected patients (4 hours+) is longer than treatment time. Treatment time should be as short as possible to prevent time overlap with infected patients. This means a patient cannot be tested before treatment in ER (for non-covid-19) starts
+
+Problem: Covid-19 infected are identified by triage using clinical symptoms. however, many infected do not have significant symptoms. In an case, this decides how patient will be treated; this is mainly for personnel safety as most infected patients are not at significant risk.
+
+Problem: Dual-issue patients, which are either actually ill or in quarantine, but have a medical need, for example, broken limb, heart-failure, etc. and therefore need non-covid treatment.
+
+People do not come. Later they will not be able to
+
+'''Resuscitation''':
+
+    Infected and suspect patients are in isolation. Resuscitation team is not wearing suits. If an event happens, by the time team puts on suit (5 minutes plus), patient is brain dead. Probably need at least 2 people in a team. A resuscitation can take up to 40 minutes
+
+'''Suits & team safety in general''':
+
+    Need: protective suits not suitable for long stay. Also means rapid cycling of team into and out of suits – wastes suits, wastes time and increases infection risk
+
+    Need: suits take 5 min plus to put on, and need to be put on each time you have an incursion into isolated ward. 30 seconds to 1 minute would be best
+
+    Need: if a team member gets infected, everybody they worked with are put in isolation or may actually get ill. There is a need for software which plans teams, including maintaining flexibility in scheduling and member availability, so that infection will "take out" only a small part of manpower. This is also true for non-covid personnel (specialists, of whom there are only a few) who consult on covid patients.
+
+    Need: medical personal can be under nearly continuous tracking. There is a need for a way to collect information unobtrusively so as to track disease infection and prognosis, and possibly generate early detection methods. Installation:
+
+    Need: easy and fast creation of negative pressure rooms and tents.
+
+    Need: for all medical team to feel suitably protected
+
+'''Patient management''':
+
+    Need: patient intake current involves, clinical diagnosis, testing, unlocking isolation ward and patient ingress, suited-nurse taking medical data nd then putting in a room. This may not be scalable.
+
+Problem. Many patients under isolation are not bed-ridden and get antsy, and may not cooperate. This is especially important when a team member enters the isolation ward and should not come in contact with these patients. Patients are between 1-4 in a room in wards. In tents it could be many more.
+
+    Problem. A significant percentage of patients need assistance in daily living activities
+
+    Need: For those patients which can, define a way of the patients providing self care or even care for other patients. Most patients are at most mildly ill!
+
+    Need: release patients as soon as possible when non-infecting (e.g., two negative tests one day apart) or when suitable for home care. How to identify this point, how to get them home and what type of home care will allow them to leave sooner.
+
+'''Restrictive medicine, generates special problems''':
+
+    Need: complex system of cameras and surveillance: on patient faces, on equipment and in general in ward
+
+    Need: A range of different remote & automatic operations - taking blood (e.g., 10cc), taking blood pressure, adjusting equipment, giving medicine (some in form of pills), changing batteries/charging equipment
+
+    Need: easy way to train personnel used to on-patient treatment, to perform restrictive medicine. This includes both day-to-day care and responding to alert situations, also those short of actual resuscitation. Will include in part web pages, self-paced training, videos.
+
+General need: data interoperation especially of wide range of systems. As crisis deepens, the range of equipment models being used will increase. In some cases, need a way to read and automatically enter data shown on equipment into emr. Different hospitals may use different data systems.
+
+    Remote data sensing: especially audio (of lungs), but also standard measurements. It should be assumed that existing "smart" equipment will run out, so ways of repurposing other equipment, such as fitbit, is useful. Some systems do not work well once ventilation is initiated and one cannot expect all ventilators to provided even respiratory sensing. Some systems require patient cooperation.
+
+    Need: command and control for guiding and talking to medical personnel who have an incursion into the isolation ward. This includes communication equipment that is less interfered with by noise such as beeps and air flow sounds. It also includes automatic dictation systems that can work under such conditions
+
+    Problem: restrictive medicine is binary – either you are in isolation or not. In isolation, all protocols are followed. Would be nice to have an intermediate state, though it is not easy to maintain quarantine in such conditions. Current solution is to move as many patients as possible out of the hospital.
+
+'''Data processing''':
+
+General problem: Large amounts of data are being generated, however, some data is not saved, some does not make it easily into MER systems and much is not acted on to change treatment methods. 
+
+Need: actual needs and problems depends on the shape of the unfolding of the crisis. What is needed is an online model which shows the various needs for treatment, beds, equipment, various stages of patients, medical personnel availability as a function of crisis development, so that better assessment of material needs can be made.
+
+'''Testing''':
+
+    Problem: test cycle time is very long, partly due to agglomeration of tests, partly due to sample preparation and partly due to the number of PCT cycles need. What is needed is a test solution where the entire time from start to finish is short, say 30 minutes.
+
+Need: early testing, especially of medical team.
+
+Problem: processing samples is a risk – exposing swab makes aerosol, as do blood test processing. What is needed is a fixing solution which immediately when test is taken from patient prevents the bio-material from being infectious
+
+    Information need: baseline values for various conditions (such as viral load) not clear yet.
+
+    Information need: more data is need on pooling sensitivity
+
+'''''''''Lung care''':
+
+    Need: Due to nebulizers, CPAP causing infectious aerosols, there is a dearth of intermediate solutions available. Many patients are sedated and ventilated when a less invasive treatment would suit, but for the risk of infection. |This increases demands on both personnel and number of available ventilators. Conversely, many patients who need such treatment do not receive it. Need intermediate solutions.
+
+    Need: mechanism to prevent Nebulizer, CPAP, etc. from causing infection-spreading aerosol
+
+    Problem: in general, a treated patient becomes an aerosol-patient.
+
+'''Ventilators''':
+
+    Problem: Prevent aerosol (which is very infectious) when insert/remove/suction
+
+    Problem: ventilated patients need more care: suction, adjustment of ventilator, blood tests (3+ times a day, perhaps 1cc each time)
+
+    Specific problem: tracking blood gasses in ventilated patients. Even if you can take blood, testing the blood is a huge task.
+
+    Need: the number of good ventilators is small (possibly less than 10% of worst case peak need), but it should be possible to design and build "good-enough" ventilators in mass amounts which have following characteristics: 1. Save significantly more patients than they are expected to injure. 2. Easily operated by non-skilled persons.
+
+    Need: Expect many patients to need two weeks on ventilation (some long after pandemic is stopped). What is needed is a mathematical model to allow the prediction of ventilation needs
+
+    Need: expect thousands of ventilated patients within a few weeks. Need a better definition of this need
+
+'''Other equipment needs''':
+
+    Syringe pumps, infusion pumps, feeding systems – in general tools needs for care of patients in ICU, in addition to monitoring systems.
+
+    Information need: which of these equipment types is actually expected to be in shortage.
+
+    Problem: as crisis deepens, average training level of personnel will be lower, so idiot-proof methods, protocols and devices are needed.
+
+
+
+
+
+
+
+
+
