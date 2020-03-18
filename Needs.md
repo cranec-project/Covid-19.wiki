@@ -3,7 +3,10 @@ please note that needs for the short term are probably characterized by fitting 
 
 **how it works** 
 
-Needs are organized as issues in the github framework. Each issue has labels that identify its state and also type. this helps you search.
+Needs are organized as issues in the github framework. Each issue has labels that identify its state and also type. this helps you search. Click [here](https://github.com/cranec-project/Covid-19/issues)to go to issues.
+
+click [here](https://github.com/cranec-project/Covid-19/labels/Need) to go to needs entry and review.
+
 to add an issue you need to be logged into github; github will prompt you to join.
 To the extent possible, pls elaborate on existing needs, rather than add new ones. it is expected that different people will experience different needs.
 the more detailed the need the better.
