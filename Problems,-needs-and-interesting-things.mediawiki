@@ -43,11 +43,12 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *[https://github.com/cranec-project/Covid-19/issues/23 Need]: protective suits not suitable for long stay. Also means rapid cycling of team into and out of suits – wastes suits, wastes time and increases infection risk
 *[https://github.com/cranec-project/Covid-19/issues/10 Need]: suits take 5 min plus to put on, and need to be put on each time you have an incursion into isolated ward. 30 seconds to 1 minute would be best
 *[https://github.com/cranec-project/Covid-19/issues/24 Need]: if a team member gets infected, everybody they worked with are put in isolation or may actually get ill. There is a need for software which plans teams, including maintaining flexibility in scheduling and member availability, so that infection will "take out" only a small part of manpower. This is also true for non-covid personnel (specialists, of whom there are only a few) who consult on covid patients.
-*Need: medical personal can be under nearly continuous tracking. There is a need for a way to collect information unobtrusively so as to track disease infection and prognosis, and possibly generate early detection methods. Installation:
-*Need: easy and fast creation of negative pressure rooms and tents.
-*Need: for all medical team to feel suitably protected
+*[https://github.com/cranec-project/Covid-19/issues/25 Need]: medical personal can be under nearly continuous tracking. There is a need for a way to collect information unobtrusively so as to track disease infection and prognosis, and possibly generate early detection methods. 
+'''Installation''':
+*[https://github.com/cranec-project/Covid-19/issues/26 Need]: easy and fast creation of negative pressure rooms and tents.
+*[https://github.com/cranec-project/Covid-19/issues/27 Need]: for all medical team to feel suitably protected
 '''Patient management''':
-*Need: patient intake current involves, clinical diagnosis, testing, unlocking isolation ward and patient ingress, suited-nurse taking medical data and then putting in a room. This may not be scalable.
+*[https://github.com/cranec-project/Covid-19/issues/28 Need]: patient intake current involves, clinical diagnosis, testing, unlocking isolation ward and patient ingress, suited-nurse taking medical data and then putting in a room. This may not be scalable.
 *Problem. Many patients under isolation are not bed-ridden and get antsy, and may not cooperate. This is especially important when a team member enters the isolation ward and should not come in contact with these patients. Patients are between 1-4 in a room in wards. In tents it could be many more.
 *Problem. A significant percentage of patients need assistance in daily living activities
 *Need: For those patients which can, define a way of the patients providing self care or even care for other patients. Most patients are at most mildly ill!
