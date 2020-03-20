@@ -11,5 +11,7 @@ General information about how patients are treated [before](https://github.com/c
 
 General information about treating non-corona patients [during](https://github.com/cranec-project/Covid-19/wiki/Treating-non-corona-patients-during-overwhelm) overwhelm.
 
+General information about testing can be found [here](https://github.com/cranec-project/Covid-19/wiki/Testing-process-(lab)---overview) overwhelm.
+
 Some additional resources may be found [here](https://github.com/cranec-project/Covid-19/wiki/Some-resources).
 
