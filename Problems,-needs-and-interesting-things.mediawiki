@@ -66,7 +66,7 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *[https://github.com/cranec-project/Covid-19/issues/42 Need]: actual needs and problems depends on the shape of the unfolding of the crisis. What is needed is an online model which shows the various needs for treatment, beds, equipment, various stages of patients, medical personnel availability as a function of crisis development, so that better assessment of material needs can be made.
 '''Testing''':
 *Problem: test cycle time is very long, partly due to agglomeration of tests, partly due to sample preparation and partly due to the number of PCT cycles need. What is needed is a test solution where the entire time from start to finish is short, say 30 minutes. right now there ARE solutions, just expensive.
-*Need: early testing, especially of medical team.
+*[https://github.com/cranec-project/Covid-19/issues/27 Need]: early testing, especially of medical team.
 *[https://github.com/cranec-project/Covid-19/issues/41 Problem]: processing samples is a risk – exposing swab makes aerosol, as do blood test processing. What is needed is a fixing solution which immediately when test is taken from patient prevents the bio-material from being infectious
 *[https://github.com/cranec-project/Covid-19/issues/15 Information need]: baseline values for various conditions (such as viral load) not clear yet.
 *[https://github.com/cranec-project/Covid-19/issues/43 Information need]: more data is need on pooling sensitivity. seems like it is being handled
