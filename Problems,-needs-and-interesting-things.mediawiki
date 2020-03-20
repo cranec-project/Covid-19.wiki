@@ -62,8 +62,8 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *[https://github.com/cranec-project/Covid-19/issues/40 Need]: command and control for guiding and talking to medical personnel who have an incursion into the isolation ward. This includes communication equipment that is less interfered with by noise such as beeps and air flow sounds. It also includes automatic dictation systems that can work under such conditions
 *[https://github.com/cranec-project/Covid-19/issues/44 Problem]: restrictive medicine is binary – either you are in isolation or not. In isolation, all protocols are followed. Would be nice to have an intermediate state, though it is not easy to maintain quarantine in such conditions. Current solution is to move as many patients as possible out of the hospital.
 '''Data processing''':
-*General problem: Large amounts of data are being generated, however, some data is not saved, some does not make it easily into MER systems and much is not acted on to change treatment methods. 
-*Need: actual needs and problems depends on the shape of the unfolding of the crisis. What is needed is an online model which shows the various needs for treatment, beds, equipment, various stages of patients, medical personnel availability as a function of crisis development, so that better assessment of material needs can be made.
+*[https://github.com/cranec-project/Covid-19/issues/38 General problem]: Large amounts of data are being generated, however, some data is not saved, some does not make it easily into MER systems and much is not acted on to change treatment methods. 
+*[https://github.com/cranec-project/Covid-19/issues/42 Need]: actual needs and problems depends on the shape of the unfolding of the crisis. What is needed is an online model which shows the various needs for treatment, beds, equipment, various stages of patients, medical personnel availability as a function of crisis development, so that better assessment of material needs can be made.
 '''Testing''':
 *Problem: test cycle time is very long, partly due to agglomeration of tests, partly due to sample preparation and partly due to the number of PCT cycles need. What is needed is a test solution where the entire time from start to finish is short, say 30 minutes. right now there ARE solutions, just expensive.
 *Need: early testing, especially of medical team.
@@ -71,13 +71,13 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *[https://github.com/cranec-project/Covid-19/issues/15 Information need]: baseline values for various conditions (such as viral load) not clear yet.
 *[https://github.com/cranec-project/Covid-19/issues/43 Information need]: more data is need on pooling sensitivity. seems like it is being handled
 '''Lung care''':
-*Need: Due to nebulizers, CPAP causing infectious aerosols, there is a dearth of intermediate solutions available. Many patients are sedated and ventilated when a less invasive treatment would suit, but for the risk of infection. |This increases demands on both personnel and number of available ventilators. Conversely, many patients who need such treatment do not receive it. Need intermediate solutions.
-*Need: mechanism to prevent Nebulizer, CPAP, etc. from causing infection-spreading aerosol
-*Problem: in general, a treated patient becomes an aerosol-patient.
+*[https://github.com/cranec-project/Covid-19/issues/9 Need]: Due to nebulizers, BiPAP causing infectious aerosols, there is a dearth of intermediate solutions available. Many patients are sedated and ventilated when a less invasive treatment would suit, but for the risk of infection. |This increases demands on both personnel and number of available ventilators. Conversely, many patients who need such treatment do not receive it. Need intermediate solutions.
+*[https://github.com/cranec-project/Covid-19/issues/9 Need]: mechanism to prevent Nebulizer, BiPAP, etc. from causing infection-spreading aerosol
+*[https://github.com/cranec-project/Covid-19/issues/45 Problem]: in general, a treated patient becomes an aerosol-patient.
 '''Ventilators''':
-*Problem: Prevent aerosol (which is very infectious) when insert/remove/suction
-*Problem: ventilated patients need more care: suction, adjustment of ventilator, blood tests (3+ times a day, perhaps 1cc each time)
-*Specific problem: tracking blood gasses in ventilated patients. Even if you can take blood, testing the blood is a huge task.
+*[https://github.com/cranec-project/Covid-19/issues/45 Problem]: Prevent aerosol (which is very infectious) when insert/remove/suction
+*[https://github.com/cranec-project/Covid-19/issues/46 Problem]: ventilated patients need more care: suction, adjustment of ventilator, blood tests (3+ times a day, perhaps 1cc each time)
+*[https://github.com/cranec-project/Covid-19/issues/37 Specific problem]: tracking blood gasses in ventilated patients. Even if you can take blood, testing the blood is a huge task.
 *[https://github.com/cranec-project/Covid-19/issues/7 Need]: the number of good ventilators is small (possibly less than 10% of worst case peak need), but it should be possible to design and build "good-enough" ventilators in mass amounts which have following characteristics: 
 **# Save significantly more patients than they are expected to injure. 
 **# Easily operated by non-skilled persons.
