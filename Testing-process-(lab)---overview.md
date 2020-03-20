@@ -40,10 +40,11 @@ there are three types of tests:
 In addition, between steps 1 and 2, the sample is marked, put in a box, put in another box with dry ice, put in a cold-storage box, sealed and wrapped up. it may be in transit 6 hours or more.
 
 **Comments**
+
 The current test does not measure absolute viral load, although it can be done if a standard (calibration) curve is generated from known samples that are analyzed in parallel with the clinical samples. This requires extra work and slows down the testing as it requires using additional wells (“spots”) in the assay.
 
 
-While step 4 is a significant bottleneck, there has been developed a virus-inactivating-agent to use at step 1, so the swab is immediately made non-contagious
+While step 4 is a significant bottleneck, there has been developed a virus-inactivating-agent to use at step 1, so the swab is immediately made non-contagious.
 
 
 
