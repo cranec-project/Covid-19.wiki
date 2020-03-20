@@ -49,10 +49,10 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *[https://github.com/cranec-project/Covid-19/issues/27 Need]: for all medical team to feel suitably protected
 '''Patient management''':
 *[https://github.com/cranec-project/Covid-19/issues/28 Need]: patient intake current involves, clinical diagnosis, testing, unlocking isolation ward and patient ingress, suited-nurse taking medical data and then putting in a room. This may not be scalable.
-*Problem. Many patients under isolation are not bed-ridden and get antsy, and may not cooperate. This is especially important when a team member enters the isolation ward and should not come in contact with these patients. Patients are between 1-4 in a room in wards. In tents it could be many more.
-*Problem. A significant percentage of patients need assistance in daily living activities
-*Need: For those patients which can, define a way of the patients providing self care or even care for other patients. Most patients are at most mildly ill!
-*Need: release patients as soon as possible when non-infecting (e.g., two negative tests one day apart) or when suitable for home care. How to identify this point, how to get them home and what type of home care will allow them to leave sooner.
+*[https://github.com/cranec-project/Covid-19/issues/32 Problem]. Many patients under isolation are not bed-ridden and get antsy, and may not cooperate. This is especially important when a team member enters the isolation ward and should not come in contact with these patients. Patients are between 1-4 in a room in wards. In tents it could be many more.
+*[https://github.com/cranec-project/Covid-19/issues/33 Problem]. A significant percentage of patients need assistance in daily living activities
+*[https://github.com/cranec-project/Covid-19/issues/33 Need]: For those patients which can, define a way of the patients providing self care or even care for other patients. Most patients are at most mildly ill!
+*[https://github.com/cranec-project/Covid-19/issues/34 Need]: release patients as soon as possible when non-infecting (e.g., two negative tests one day apart) or when suitable for home care. How to identify this point, how to get them home and what type of home care will allow them to leave sooner.
 '''Restrictive medicine, generates special problems''':
 *Need: complex system of cameras and surveillance: on patient faces, on equipment and in general in ward
 *Need: A range of different remote & automatic operations - taking blood (e.g., 10cc), taking blood pressure, adjusting equipment, giving medicine (some in form of pills), changing batteries/charging equipment
