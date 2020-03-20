@@ -59,17 +59,17 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *[https://github.com/cranec-project/Covid-19/issues/11 Need]: easy way to train personnel used to on-patient treatment, to perform restrictive medicine. This includes both day-to-day care and responding to alert situations, also those short of actual resuscitation. Will include in part web pages, self-paced training, videos.
 *[https://github.com/cranec-project/Covid-19/issues/38 General need]: data interoperation especially of wide range of systems. As crisis deepens, the range of equipment models being used will increase. In some cases, need a way to read and automatically enter data shown on equipment into emr. Different hospitals may use different data systems.
 *[https://github.com/cranec-project/Covid-19/issues/39 Remote data sensing]: especially audio (of lungs), but also standard measurements. It should be assumed that existing "smart" equipment will run out, so ways of repurposing other equipment, such as fitbit, is useful. Some systems do not work well once ventilation is initiated and one cannot expect all ventilators to provided even respiratory sensing. Some systems require patient cooperation.
-*Need: command and control for guiding and talking to medical personnel who have an incursion into the isolation ward. This includes communication equipment that is less interfered with by noise such as beeps and air flow sounds. It also includes automatic dictation systems that can work under such conditions
-*Problem: restrictive medicine is binary – either you are in isolation or not. In isolation, all protocols are followed. Would be nice to have an intermediate state, though it is not easy to maintain quarantine in such conditions. Current solution is to move as many patients as possible out of the hospital.
+*[https://github.com/cranec-project/Covid-19/issues/40 Need]: command and control for guiding and talking to medical personnel who have an incursion into the isolation ward. This includes communication equipment that is less interfered with by noise such as beeps and air flow sounds. It also includes automatic dictation systems that can work under such conditions
+*[https://github.com/cranec-project/Covid-19/issues/44 Problem]: restrictive medicine is binary – either you are in isolation or not. In isolation, all protocols are followed. Would be nice to have an intermediate state, though it is not easy to maintain quarantine in such conditions. Current solution is to move as many patients as possible out of the hospital.
 '''Data processing''':
 *General problem: Large amounts of data are being generated, however, some data is not saved, some does not make it easily into MER systems and much is not acted on to change treatment methods. 
 *Need: actual needs and problems depends on the shape of the unfolding of the crisis. What is needed is an online model which shows the various needs for treatment, beds, equipment, various stages of patients, medical personnel availability as a function of crisis development, so that better assessment of material needs can be made.
 '''Testing''':
-*Problem: test cycle time is very long, partly due to agglomeration of tests, partly due to sample preparation and partly due to the number of PCT cycles need. What is needed is a test solution where the entire time from start to finish is short, say 30 minutes.
+*Problem: test cycle time is very long, partly due to agglomeration of tests, partly due to sample preparation and partly due to the number of PCT cycles need. What is needed is a test solution where the entire time from start to finish is short, say 30 minutes. right now there ARE solutions, just expensive.
 *Need: early testing, especially of medical team.
-*Problem: processing samples is a risk – exposing swab makes aerosol, as do blood test processing. What is needed is a fixing solution which immediately when test is taken from patient prevents the bio-material from being infectious
-*Information need: baseline values for various conditions (such as viral load) not clear yet.
-*Information need: more data is need on pooling sensitivity
+*[https://github.com/cranec-project/Covid-19/issues/41 Problem]: processing samples is a risk – exposing swab makes aerosol, as do blood test processing. What is needed is a fixing solution which immediately when test is taken from patient prevents the bio-material from being infectious
+*[https://github.com/cranec-project/Covid-19/issues/15 Information need]: baseline values for various conditions (such as viral load) not clear yet.
+*[https://github.com/cranec-project/Covid-19/issues/43 Information need]: more data is need on pooling sensitivity. seems like it is being handled
 '''Lung care''':
 *Need: Due to nebulizers, CPAP causing infectious aerosols, there is a dearth of intermediate solutions available. Many patients are sedated and ventilated when a less invasive treatment would suit, but for the risk of infection. |This increases demands on both personnel and number of available ventilators. Conversely, many patients who need such treatment do not receive it. Need intermediate solutions.
 *Need: mechanism to prevent Nebulizer, CPAP, etc. from causing infection-spreading aerosol
@@ -78,15 +78,13 @@ Patients are divided into mild, severe and critical. Many of the severe and crit
 *Problem: Prevent aerosol (which is very infectious) when insert/remove/suction
 *Problem: ventilated patients need more care: suction, adjustment of ventilator, blood tests (3+ times a day, perhaps 1cc each time)
 *Specific problem: tracking blood gasses in ventilated patients. Even if you can take blood, testing the blood is a huge task.
-*Need: the number of good ventilators is small (possibly less than 10% of worst case peak need), but it should be possible to design and build "good-enough" ventilators in mass amounts which have following characteristics: 
+*[https://github.com/cranec-project/Covid-19/issues/7 Need]: the number of good ventilators is small (possibly less than 10% of worst case peak need), but it should be possible to design and build "good-enough" ventilators in mass amounts which have following characteristics: 
 **# Save significantly more patients than they are expected to injure. 
 **# Easily operated by non-skilled persons.
-*Need: Expect many patients to need two weeks on ventilation (some long after pandemic is stopped). What is needed is a mathematical model to allow the prediction of ventilation needs
-*Need: expect thousands of ventilated patients within a few weeks. Need a better definition of this need
+*[https://github.com/cranec-project/Covid-19/issues/1 Need]: Expect many patients to need two weeks on ventilation (some long after pandemic is stopped). What is needed is a mathematical model to allow the prediction of ventilation needs. in general expect thousands of ventilated patients within a few weeks. Need a better definition of this need
 '''Other equipment needs''':
-*Syringe pumps, infusion pumps, feeding systems – in general tools needs for care of patients in ICU, in addition to monitoring systems.
-*Information need: which of these equipment types is actually expected to be in shortage.
-*Problem: as crisis deepens, average training level of personnel will be lower, so idiot-proof methods, protocols and devices are needed.
+*[https://github.com/cranec-project/Covid-19/issues/42 Information need]: which of these equipment types is actually expected to be in shortage. for example: Syringe pumps, infusion pumps, feeding systems – in general tools needs for care of patients in ICU, in addition to monitoring systems.
+*[https://github.com/cranec-project/Covid-19/issues/11 Problem]: as crisis deepens, average training level of personnel will be lower, so idiot-proof methods, protocols and devices are needed.
 
 
 
