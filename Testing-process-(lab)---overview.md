@@ -11,11 +11,11 @@ there are three types of tests:
 
 
 
-type #1 are expensive but give results fast, in ~ 30 minutes. Simply take swab, put in kit, wait 30 minutes.
+**Type #1** are expensive but give results fast, in ~ 30 minutes. Simply take swab, put in kit, wait 30 minutes.
 
 
 
-Type #2 is carried out as follows:
+**Type #2** is carried out as follows:
 
 1. Sample the patient using a swab kit (transport medium which maintains the swab viable, is integrated into the sampling procedure).
 
@@ -31,18 +31,16 @@ Type #2 is carried out as follows:
 
 7. Take 5 microliters of elution and perform one-step RT-qPCR to detect and quantify the viral RNA - between 45 and 80 minutes, depending on machine and reagents used. 
 
-8. Measured analytical sensitivity is ~5 target copies per sample. Clinical sensitivity is probably above 95% (hopefully less than 5% false negative)
+8. Measured analytical sensitivity is ~5 target copies per sample. Clinical sensitivity is probably above 95% (hopefully less than 5% false negative).
 
 
 
-Type #3 is the same as type #2 but is in far greater numbers and overwhelms the process.
+**Type #3** is the same as type #2 but is in far greater numbers and overwhelms the process.
 
-in addition, between steps 1 and 2, the sample is marked, put in a box, put in another box with dry ice, put in a cold-storage box, sealed and wrapped up. it may be in transit 6 hours or more.
+In addition, between steps 1 and 2, the sample is marked, put in a box, put in another box with dry ice, put in a cold-storage box, sealed and wrapped up. it may be in transit 6 hours or more.
 
-
-
+**Comments**
 The current test does not measure absolute viral load, although it can be done if a standard (calibration) curve is generated from known samples that are analyzed in parallel with the clinical samples. This requires extra work and slows down the testing as it requires using additional wells (“spots”) in the assay.
-
 
 
 While step 4 is a significant bottleneck, there has been developed a virus-inactivating-agent to use at step 1, so the swab is immediately made non-contagious
