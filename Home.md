@@ -8,6 +8,7 @@ The purpose of the CRANEC project is to make sure these groups get useful medica
 
 Most readers should go to [needs](https://github.com/cranec-project/Covid-19/wiki/Needs).
 
+**Help** would be appreciated in upkeeping the site, managing issues and adding new information and needs.
 
 General information about:
 *  how patients are treated [before](https://github.com/cranec-project/Covid-19/wiki/How-corona-patients-are-treated-before-overwhelm) and [during](https://github.com/cranec-project/Covid-19/wiki/Treating-corona-patients-during-overwhelm) overwhelm.
