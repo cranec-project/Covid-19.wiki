@@ -16,7 +16,7 @@ click [here](https://github.com/cranec-project/Covid-19/labels/Need) to go to ne
 
 click [here](https://github.com/cranec-project/Covid-19/labels/Priority%3AHigh) to see high-priority needs.
 
-click [here](https://github.com/cranec-project/Covid-19/labels/https://github.com/cranec-project/Covid-19/labels/At%20overwhelm%20stage) to see needs relating to needs when teh medical system is at an overwhelm state.
+click [here](https://github.com/cranec-project/Covid-19/labels/https://github.com/cranec-project/Covid-19/labels/At%20overwhelm%20stage) to see needs relating to needs when the medical system is at an overwhelm state.
 
 click [here](https://github.com/cranec-project/Covid-19/labels/Tech%3AAI_s%2Fw) to see needs which may be suitable for solving using AI and other software. Many of the problems seem to need multiple disciplines.
 
