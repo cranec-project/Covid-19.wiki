@@ -6,7 +6,7 @@ Feel free to add your group to [this page](https://github.com/cranec-project/Cov
 
 The purpose of the CRANEC project is to make sure these groups get useful medical data from the front line and have a way to bring their solutions to rapid testing and feedback.
 
-Most readers should go to [needs](https://github.com/cranec-project/Covid-19/wiki/Needs).
+**Most readers** should go to [needs](https://github.com/cranec-project/Covid-19/wiki/Needs).
 
 **[Help](mailto:cranec.project@gmail.com?subject=I%20Want%20To%20Help)** would be appreciated in upkeeping the site, managing issues and adding new information and needs.
 
