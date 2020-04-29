@@ -1,1 +1,2 @@
-this page is a stub
+We seem to have avoided overwhelm (so far).
+[Guidelines from china](https://github.com/cranec-project/Covid-19/blob/master/data_sources/The%20Official%20Chinese%20Government%20Guide%20to%20Diagnosing%20and%20Treating%20the%20Novel%20Coronavirus.pdf)
